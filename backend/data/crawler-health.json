@@ -1,0 +1,38 @@
+{
+  "updatedAt": "2026-04-10T08:31:55.976Z",
+  "items": [
+    {
+      "name": "hotStocks",
+      "label": "热门股票",
+      "lastRunAt": "2026-04-10T06:27:32.865Z",
+      "lastSuccessAt": "2026-04-10T06:27:32.865Z",
+      "lastDurationMs": 991,
+      "lastStatus": "ok",
+      "lastError": null,
+      "successCount": 9,
+      "failureCount": 0
+    },
+    {
+      "name": "ipos",
+      "label": "新股打新",
+      "lastRunAt": "2026-04-10T08:31:55.976Z",
+      "lastSuccessAt": "2026-04-10T08:31:55.976Z",
+      "lastDurationMs": 360,
+      "lastStatus": "ok",
+      "lastError": null,
+      "successCount": 10,
+      "failureCount": 0
+    },
+    {
+      "name": "marketOverview",
+      "label": "市场总览",
+      "lastRunAt": "2026-04-10T06:27:41.757Z",
+      "lastSuccessAt": "2026-04-10T06:27:41.757Z",
+      "lastDurationMs": 9877,
+      "lastStatus": "ok",
+      "lastError": null,
+      "successCount": 7,
+      "failureCount": 0
+    }
+  ]
+}

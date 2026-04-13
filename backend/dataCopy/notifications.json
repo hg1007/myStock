@@ -1,0 +1,42 @@
+[
+  {
+    "id": "n-1775565177463-1",
+    "userId": "default",
+    "targetSymbol": "920177",
+    "targetType": "ipo",
+    "message": "「恒道科技」将于 1 天后开始申购，请留意。",
+    "remindKind": "1d",
+    "createdAt": "2026-04-07T12:32:57.463Z",
+    "read": false
+  },
+  {
+    "id": "n-1775565177473-2",
+    "userId": "default",
+    "targetSymbol": "920177",
+    "targetType": "ipo",
+    "message": "「恒道科技」将于 1 小时后开始申购，请留意。",
+    "remindKind": "1h",
+    "createdAt": "2026-04-07T12:32:57.473Z",
+    "read": false
+  },
+  {
+    "id": "n-1775615468093-1",
+    "userId": "default",
+    "targetSymbol": "920007",
+    "targetType": "ipo",
+    "message": "「酉立智能」将于 1 天后开始申购，请留意。",
+    "remindKind": "1d",
+    "createdAt": "2026-04-08T02:31:08.093Z",
+    "read": false
+  },
+  {
+    "id": "n-1775615468101-2",
+    "userId": "default",
+    "targetSymbol": "920007",
+    "targetType": "ipo",
+    "message": "「酉立智能」将于 1 小时后开始申购，请留意。",
+    "remindKind": "1h",
+    "createdAt": "2026-04-08T02:31:08.101Z",
+    "read": false
+  }
+]

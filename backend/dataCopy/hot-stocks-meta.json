@@ -1,0 +1,9 @@
+{
+  "source": "csi500",
+  "sourceLabel": "中证500成分股",
+  "provider": "多源聚合（新浪公开接口 + 东方财富）",
+  "providerUrl": "https://vip.stock.finance.sina.com.cn",
+  "officialReference": "https://www.csindex.com.cn",
+  "count": 425,
+  "updatedAt": "2026-04-09T06:50:59.150Z"
+}

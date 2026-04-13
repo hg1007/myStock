@@ -1,0 +1,44 @@
+[
+  {
+    "userId": "default",
+    "name": "默认分组",
+    "order": 0,
+    "createdAt": "2026-04-07T12:49:55.373Z"
+  },
+  {
+    "userId": "default",
+    "name": "短线观察",
+    "order": 1,
+    "createdAt": "2026-04-07T12:49:55.388Z"
+  },
+  {
+    "userId": "default",
+    "name": "价值投资",
+    "order": 2,
+    "createdAt": "2026-04-07T12:49:55.410Z"
+  },
+  {
+    "userId": "default",
+    "name": "111",
+    "order": 3,
+    "createdAt": "2026-04-08T02:45:36.504Z"
+  },
+  {
+    "userId": "default",
+    "name": "测试分组A",
+    "order": 4,
+    "createdAt": "2026-04-08T03:29:42.544Z"
+  },
+  {
+    "userId": "default",
+    "name": "测试分组B",
+    "order": 5,
+    "createdAt": "2026-04-08T03:30:39.220Z"
+  },
+  {
+    "userId": "default",
+    "name": "测试",
+    "order": 6,
+    "createdAt": "2026-04-08T09:50:38.789Z"
+  }
+]

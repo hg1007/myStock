@@ -1,0 +1,37 @@
+﻿---
+description: Encoding Safety Rules (No Mojibake)
+globs: ["**/*"]
+alwaysApply: true
+---
+# Encoding Safety Rules
+
+## Goal
+Prevent text encoding corruption during edits.
+
+## Required Rules
+
+1. Do not rewrite entire text files unless explicitly requested.
+2. Prefer minimal line-level edits (`apply_patch`) over full-file read/replace/write.
+3. Do not use bulk string replacement commands (`Get-Content -Raw ...; Set-Content ...`) on user-facing text files.
+4. If a full rewrite is unavoidable, write with explicit UTF-8 and preserve line endings.
+5. Never save user-facing text with ANSI/GBK/UTF-16 defaults.
+6. If a file already contains suspicious encoding artifacts, stop and ask before continuing broad edits.
+7. After editing user-facing files (`*.md`, `*.vue`, `*.ts`, `*.json`), run a quick post-edit scan before finishing.
+
+## Safe Write Examples
+
+```powershell
+Set-Content -Path <file> -Value <text> -Encoding utf8
+Out-File -FilePath <file> -InputObject <text> -Encoding utf8
+Get-Content -Path <file> -Encoding utf8
+```
+
+## Verification Checklist
+
+Run a targeted scan on changed files and confirm no mojibake patterns:
+
+```powershell
+rg -n "�|鐪|鎬|瀹屾垚|澶辫触" <changed-files>
+```
+
+If matches appear in newly edited lines, fix them before completing the task.

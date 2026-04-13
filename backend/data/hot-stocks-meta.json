@@ -1,0 +1,9 @@
+{
+  "source": "hs300",
+  "sourceLabel": "沪深300成分股",
+  "provider": "多源聚合（新浪公开接口 + 东方财富）",
+  "providerUrl": "https://vip.stock.finance.sina.com.cn",
+  "officialReference": "https://www.csindex.com.cn",
+  "count": 300,
+  "updatedAt": "2026-04-10T06:27:31.872Z"
+}

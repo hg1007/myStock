@@ -1,0 +1,20 @@
+[
+  {
+    "userId": "default",
+    "name": "默认分组",
+    "order": 0,
+    "createdAt": "2026-04-09T10:37:10.385Z"
+  },
+  {
+    "userId": "default",
+    "name": "短线观察",
+    "order": 1,
+    "createdAt": "2026-04-10T02:23:12.987Z"
+  },
+  {
+    "userId": "default",
+    "name": "价值投资",
+    "order": 2,
+    "createdAt": "2026-04-10T02:23:12.999Z"
+  }
+]

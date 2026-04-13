@@ -1,0 +1,80 @@
+{
+  "takenAt": "2026-04-10T06:27:31.876Z",
+  "indices": {
+    "cn": [
+      {
+        "symbol": "000001",
+        "name": "上证指数",
+        "market": "CN",
+        "price": 3993.407,
+        "changePercent": 0.69
+      },
+      {
+        "symbol": "399006",
+        "name": "创业板指",
+        "market": "CN",
+        "price": 3468.65,
+        "changePercent": 4.37
+      }
+    ],
+    "us": [
+      {
+        "symbol": "DJI",
+        "name": "道琼斯",
+        "market": "US",
+        "price": 48185.8008,
+        "changePercent": 0.58
+      },
+      {
+        "symbol": "IXIC",
+        "name": "纳斯达克综合",
+        "market": "US",
+        "price": 22822.4171,
+        "changePercent": 0.83
+      }
+    ]
+  },
+  "commodities": {
+    "gold": {
+      "symbol": "XAU",
+      "name": "黄金现货",
+      "price": 1045.91,
+      "unit": "CNY/gram",
+      "changePercent": 0.7115895697723781
+    },
+    "silver": {
+      "symbol": "XAG",
+      "name": "白银现货",
+      "price": 16.53525617052743,
+      "unit": "CNY/g",
+      "changePercent": 1.6880783420362113
+    },
+    "oil": null
+  },
+  "fx": {
+    "usdCny": {
+      "pair": "USD/CNY",
+      "rate": 6.8347
+    }
+  },
+  "breadth": {
+    "market": "A",
+    "total": 5501,
+    "up": 4232,
+    "down": 1148,
+    "flat": 121,
+    "source": "sina-node",
+    "fetched": 5501,
+    "providers": [
+      {
+        "source": "sina-node",
+        "total": 5501,
+        "up": 4232,
+        "down": 1148,
+        "flat": 121,
+        "fetched": 5501
+      }
+    ],
+    "updatedAt": "2026-04-10T06:27:31.883Z"
+  }
+}

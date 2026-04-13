@@ -1,0 +1,56 @@
+[
+  {
+    "userId": "default",
+    "targetSymbol": "301TEST",
+    "targetType": "ipo",
+    "createdAt": "2026-04-10T02:23:12.970Z",
+    "enableIpoRemind": true,
+    "enablePriceAlert": null,
+    "groupName": "默认分组"
+  },
+  {
+    "userId": "default",
+    "targetSymbol": "600000",
+    "targetType": "stock",
+    "createdAt": "2026-04-10T02:23:12.993Z",
+    "enableIpoRemind": null,
+    "enablePriceAlert": null,
+    "groupName": "价值投资"
+  },
+  {
+    "userId": "default",
+    "targetSymbol": "600176",
+    "targetType": "stock",
+    "createdAt": "2026-04-10T07:30:37.715Z",
+    "enableIpoRemind": null,
+    "enablePriceAlert": null,
+    "groupName": "短线观察"
+  },
+  {
+    "userId": "default",
+    "targetSymbol": "000792",
+    "targetType": "stock",
+    "createdAt": "2026-04-10T07:30:38.734Z",
+    "enableIpoRemind": null,
+    "enablePriceAlert": null,
+    "groupName": "默认分组"
+  },
+  {
+    "userId": "default",
+    "targetSymbol": "603259",
+    "targetType": "stock",
+    "createdAt": "2026-04-10T07:30:39.310Z",
+    "enableIpoRemind": null,
+    "enablePriceAlert": null,
+    "groupName": "价值投资"
+  },
+  {
+    "userId": "default",
+    "targetSymbol": "300782",
+    "targetType": "stock",
+    "createdAt": "2026-04-10T07:30:39.807Z",
+    "enableIpoRemind": null,
+    "enablePriceAlert": null,
+    "groupName": "默认分组"
+  }
+]

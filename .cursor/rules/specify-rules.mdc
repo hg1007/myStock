@@ -1,0 +1,35 @@
+﻿---
+description: Project Development Guidelines
+globs: ["**/*"]
+alwaysApply: true
+---
+# myStock Development Guidelines
+
+Auto-generated from all feature plans. Last updated: 2026-03-04
+
+## Active Technologies
+
+- Node.js (LTS 20+) for backend, TypeScript + Vue 3 (Composition API) for frontend (001-hot-stocks-ipo)
+
+## Project Structure
+
+```text
+backend/
+frontend/
+tests/
+```
+
+## Commands
+
+npm test; npm run lint
+
+## Code Style
+
+Node.js (LTS 20+) for backend, TypeScript + Vue 3 (Composition API) for frontend: Follow standard conventions
+
+## Recent Changes
+
+- 001-hot-stocks-ipo: Added Node.js (LTS 20+) for backend, TypeScript + Vue 3 (Composition API) for frontend
+
+<!-- MANUAL ADDITIONS START -->
+<!-- MANUAL ADDITIONS END -->

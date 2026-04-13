@@ -1,0 +1,9 @@
+{
+  "source": "hot",
+  "sourceLabel": "全市场热门池",
+  "provider": "东方财富行情接口（全市场）",
+  "providerUrl": "https://push2.eastmoney.com/api/qt/clist/get",
+  "officialReference": "https://www.csindex.com.cn",
+  "count": 100,
+  "updatedAt": "2026-04-08T08:49:36.477Z"
+}

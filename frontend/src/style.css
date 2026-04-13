@@ -1,0 +1,297 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Roboto+Mono:wght@500;700&display=swap");
+
+:root {
+  --ui-bg: #080d14;
+  --ui-surface: rgba(15, 21, 31, 0.9);
+  --ui-surface-strong: rgba(10, 14, 22, 0.97);
+  --ui-surface-soft: rgba(25, 34, 48, 0.82);
+  --ui-text: #e6edf8;
+  --ui-text-muted: #91a2ba;
+  --ui-border: rgba(128, 154, 191, 0.24);
+  --ui-accent: #31b8d8;
+  --ui-accent-hover: #58c6df;
+  --ui-rise: #ff5a5a;
+  --ui-fall: #24bf86;
+  --ui-shadow: 0 16px 34px rgba(0, 0, 0, 0.42);
+  --ui-radius: 10px;
+  --ui-radius-sm: 8px;
+  --ui-nav-bg: linear-gradient(180deg, rgba(9, 13, 21, 0.97), rgba(7, 11, 18, 0.9));
+  --ui-nav-border: rgba(116, 142, 178, 0.28);
+  --ui-panel-bg: linear-gradient(160deg, rgba(22, 30, 43, 0.8), rgba(11, 16, 25, 0.92));
+  --ui-panel-bg-soft: rgba(10, 15, 24, 0.55);
+  --ui-nav-link-hover-bg: color-mix(in oklab, var(--ui-accent) 16%, transparent);
+  --ui-nav-link-active-text: color-mix(in oklab, var(--ui-accent) 48%, white);
+  --ui-nav-link-active-bg: linear-gradient(120deg, color-mix(in oklab, var(--ui-accent) 35%, transparent), color-mix(in oklab, var(--ui-accent) 24%, transparent));
+  --ui-nav-link-active-border: color-mix(in oklab, var(--ui-accent) 44%, transparent);
+  --ui-input-bg: rgba(24, 34, 50, 0.92);
+  --ui-input-border: rgba(124, 153, 191, 0.38);
+  --ui-dash-border: rgba(121, 151, 192, 0.34);
+  --ui-table-stripe: rgba(255, 255, 255, 0.02);
+  --ui-overlay: rgba(4, 8, 16, 0.75);
+  --ui-bg-grad-1: radial-gradient(1300px 760px at 18% -12%, color-mix(in oklab, var(--ui-accent) 28%, transparent), transparent 60%);
+  --ui-bg-grad-2: linear-gradient(170deg, #080d14 0%, #060a11 62%, #05080f 100%);
+  --el-color-primary: var(--ui-accent);
+  --el-color-primary-light-3: color-mix(in oklab, var(--ui-accent) 72%, white);
+  --el-color-primary-light-5: color-mix(in oklab, var(--ui-accent) 56%, white);
+  --el-color-primary-light-7: color-mix(in oklab, var(--ui-accent) 40%, white);
+  --el-color-primary-light-8: color-mix(in oklab, var(--ui-accent) 32%, white);
+  --el-color-primary-light-9: color-mix(in oklab, var(--ui-accent) 20%, white);
+  --el-color-primary-dark-2: color-mix(in oklab, var(--ui-accent) 80%, black);
+  --el-bg-color: #0f1723;
+  --el-bg-color-page: #0b121d;
+  --el-bg-color-overlay: #111a29;
+  --el-text-color-primary: var(--ui-text);
+  --el-text-color-regular: #d7e2f0;
+  --el-text-color-secondary: var(--ui-text-muted);
+  --el-border-color: #355071;
+  --el-border-color-light: #2c435f;
+  --el-fill-color-light: #172436;
+  --el-fill-color-blank: #101a28;
+  --el-input-bg-color: #101a28;
+  --el-input-border-color: #355071;
+  --el-input-text-color: #e6edf8;
+  --el-input-placeholder-color: #8fa1b7;
+  --el-select-input-color: #e6edf8;
+  --el-mask-color: rgba(4, 8, 16, 0.75);
+  font-family: "IBM Plex Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--ui-text);
+  background-color: var(--ui-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme-mode="light"] {
+  --ui-bg: #f3f7fc;
+  --ui-surface: rgba(255, 255, 255, 0.95);
+  --ui-surface-strong: rgba(255, 255, 255, 0.98);
+  --ui-surface-soft: rgba(245, 249, 255, 0.9);
+  --ui-text: #1f2a37;
+  --ui-text-muted: #5f6f82;
+  --ui-border: rgba(142, 167, 199, 0.42);
+  --ui-accent: #2f7dd4;
+  --ui-accent-hover: #245ea1;
+  --ui-rise: #d84f4f;
+  --ui-fall: #1fa06f;
+  --ui-shadow: 0 12px 24px rgba(21, 37, 56, 0.12);
+  --ui-nav-bg: linear-gradient(180deg, rgba(248, 251, 255, 0.98), rgba(242, 248, 255, 0.95));
+  --ui-nav-border: rgba(154, 180, 211, 0.46);
+  --ui-panel-bg: linear-gradient(160deg, rgba(255, 255, 255, 0.96), rgba(244, 249, 255, 0.95));
+  --ui-panel-bg-soft: rgba(237, 244, 253, 0.95);
+  --ui-nav-link-hover-bg: rgba(60, 120, 194, 0.14);
+  --ui-nav-link-active-text: #184f86;
+  --ui-nav-link-active-bg: linear-gradient(120deg, rgba(87, 146, 219, 0.28), rgba(128, 177, 232, 0.2));
+  --ui-nav-link-active-border: rgba(71, 131, 206, 0.5);
+  --ui-input-bg: rgba(255, 255, 255, 0.98);
+  --ui-input-border: rgba(153, 178, 211, 0.55);
+  --ui-dash-border: rgba(157, 179, 209, 0.62);
+  --ui-table-stripe: rgba(48, 90, 145, 0.05);
+  --ui-overlay: rgba(26, 40, 58, 0.34);
+  --ui-bg-grad-1: radial-gradient(1100px 720px at 8% -10%, rgba(78, 142, 223, 0.2), transparent 62%);
+  --ui-bg-grad-2: linear-gradient(180deg, #f2f7fd 0%, #edf4fc 48%, #e6eef8 100%);
+
+  --el-color-primary: var(--ui-accent);
+  --el-bg-color: #ffffff;
+  --el-bg-color-page: #f3f7fc;
+  --el-bg-color-overlay: #ffffff;
+  --el-text-color-primary: #1f2a37;
+  --el-text-color-regular: #334155;
+  --el-text-color-secondary: #5f6f82;
+  --el-border-color: #c1d1e5;
+  --el-border-color-light: #d7e2f1;
+  --el-fill-color-light: #f2f7fd;
+  --el-fill-color-blank: #ffffff;
+  --el-input-bg-color: #ffffff;
+  --el-input-border-color: #c1d1e5;
+  --el-input-text-color: #1f2a37;
+  --el-input-placeholder-color: #7a8ba1;
+  --el-select-input-color: #1f2a37;
+  --el-mask-color: rgba(26, 40, 58, 0.34);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--ui-bg-grad-1), var(--ui-bg-grad-2);
+}
+
+:root {
+  --animate-duration: 620ms;
+}
+
+.anim-fast {
+  --animate-duration: 460ms;
+}
+
+.anim-mid {
+  --animate-duration: 700ms;
+}
+
+.anim-soft {
+  animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1) !important;
+}
+
+#app {
+  min-height: 100vh;
+  position: relative;
+}
+
+#app::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, 0.2) 75%, transparent 100%);
+  opacity: 0.34;
+}
+
+a {
+  font-weight: 600;
+  color: var(--ui-accent);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--ui-accent-hover);
+}
+
+:root[data-theme-mode="light"] .board,
+:root[data-theme-mode="light"] .ipo-list-page,
+:root[data-theme-mode="light"] .watch-groups-page,
+:root[data-theme-mode="light"] .ipo-calendar-page,
+:root[data-theme-mode="light"] .stock-detail-page,
+:root[data-theme-mode="light"] .crawler-health,
+:root[data-theme-mode="light"] .settings-panel,
+:root[data-theme-mode="light"] .module-card,
+:root[data-theme-mode="light"] .kpi-card,
+:root[data-theme-mode="light"] .group-card,
+:root[data-theme-mode="light"] .panel,
+:root[data-theme-mode="light"] .cell,
+:root[data-theme-mode="light"] .ui-pro-card,
+:root[data-theme-mode="light"] .setting-item,
+:root[data-theme-mode="light"] .item-row {
+  background: var(--ui-panel-bg) !important;
+  border-color: var(--ui-border) !important;
+}
+
+:root[data-theme-mode="light"] .state,
+:root[data-theme-mode="light"] .empty,
+:root[data-theme-mode="light"] .empty-in-group {
+  border-color: var(--ui-dash-border) !important;
+  color: var(--ui-text-muted) !important;
+}
+
+:root[data-theme-mode="light"] input,
+:root[data-theme-mode="light"] textarea {
+  background: var(--ui-input-bg) !important;
+  border-color: var(--ui-input-border) !important;
+  color: var(--ui-text) !important;
+}
+
+:root[data-theme-mode="light"] .theme-switch,
+:root[data-theme-mode="light"] .panel,
+:root[data-theme-mode="light"] .el-table,
+:root[data-theme-mode="light"] .el-table tr,
+:root[data-theme-mode="light"] .el-table th,
+:root[data-theme-mode="light"] .el-table td {
+  color: var(--ui-text) !important;
+}
+
+:root[data-theme-mode="dark"] .el-input__wrapper,
+:root[data-theme-mode="dark"] .el-select__wrapper,
+:root[data-theme-mode="dark"] .el-textarea__inner {
+  background-color: var(--ui-input-bg) !important;
+  color: var(--ui-text) !important;
+  box-shadow: 0 0 0 1px var(--ui-input-border) inset !important;
+}
+
+:root[data-theme-mode="dark"] .el-input__inner,
+:root[data-theme-mode="dark"] .el-select__input {
+  color: var(--ui-text) !important;
+}
+
+:root[data-theme-mode="dark"] .el-input__inner::placeholder {
+  color: var(--ui-text-muted) !important;
+}
+
+:root[data-theme-mode="dark"] .el-select-dropdown,
+:root[data-theme-mode="dark"] .el-picker__popper,
+:root[data-theme-mode="dark"] .el-popper {
+  --el-bg-color-overlay: #0f1723;
+  --el-border-color-light: #2c435f;
+  --el-text-color-regular: #d7e2f0;
+}
+
+:root[data-theme-mode="dark"] .el-button--primary {
+  --el-button-bg-color: #236f8a;
+  --el-button-border-color: #236f8a;
+  --el-button-hover-bg-color: #2a819f;
+  --el-button-hover-border-color: #2a819f;
+  --el-button-active-bg-color: #1f647d;
+  --el-button-active-border-color: #1f647d;
+  --el-button-text-color: #eaf7ff;
+}
+
+:root[data-theme-mode="dark"] .el-button.is-disabled,
+:root[data-theme-mode="dark"] .el-button.is-disabled:hover,
+:root[data-theme-mode="dark"] .el-button.is-disabled:focus {
+  background-color: #152133 !important;
+  border-color: #2a3f5c !important;
+  color: #6f829b !important;
+  box-shadow: none !important;
+}
+
+:root[data-theme-mode="dark"] .el-button--primary.is-disabled,
+:root[data-theme-mode="dark"] .el-button--primary.is-disabled:hover,
+:root[data-theme-mode="dark"] .el-button--primary.is-disabled:focus {
+  background-color: #1a3f4f !important;
+  border-color: #27576d !important;
+  color: #88a7ba !important;
+}
+
+:root[data-theme-mode="dark"] .el-button--primary.is-plain.is-disabled,
+:root[data-theme-mode="dark"] .el-button--primary.is-plain.is-disabled:hover,
+:root[data-theme-mode="dark"] .el-button--primary.is-plain.is-disabled:focus {
+  background-color: rgba(29, 55, 75, 0.35) !important;
+  border-color: #2a546b !important;
+  color: #7ea1b8 !important;
+}
+
+:root[data-theme-mode="dark"] .el-button.is-text.is-disabled,
+:root[data-theme-mode="dark"] .el-button.is-link.is-disabled {
+  background: transparent !important;
+  border-color: transparent !important;
+  color: #647a93 !important;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --ui-radius: 9px;
+    --ui-radius-sm: 7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

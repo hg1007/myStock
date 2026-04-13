@@ -1,0 +1,3002 @@
+[
+  {
+    "symbol": "600000",
+    "name": "浦发银行",
+    "market": "SH",
+    "price": 9.91,
+    "changePercent": -0.201,
+    "turnover": 355014106,
+    "volume": 35847061,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600009",
+    "name": "上海机场",
+    "market": "SH",
+    "price": 27.67,
+    "changePercent": -0.324,
+    "turnover": 211179999,
+    "volume": 7608900,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600010",
+    "name": "包钢股份",
+    "market": "SH",
+    "price": 2.83,
+    "changePercent": -1.394,
+    "turnover": 3211102834,
+    "volume": 1126307482,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600011",
+    "name": "华能国际",
+    "market": "SH",
+    "price": 6.85,
+    "changePercent": 0.293,
+    "turnover": 289809240,
+    "volume": 42318084,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600015",
+    "name": "华夏银行",
+    "market": "SH",
+    "price": 7.26,
+    "changePercent": -0.82,
+    "turnover": 303123232,
+    "volume": 41592230,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600016",
+    "name": "民生银行",
+    "market": "SH",
+    "price": 3.72,
+    "changePercent": 0.541,
+    "turnover": 343499309,
+    "volume": 92419781,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600018",
+    "name": "上港集团",
+    "market": "SH",
+    "price": 5,
+    "changePercent": -0.2,
+    "turnover": 143353658,
+    "volume": 28593700,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600019",
+    "name": "宝钢股份",
+    "market": "SH",
+    "price": 6.43,
+    "changePercent": 0.469,
+    "turnover": 360438406,
+    "volume": 55996899,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600023",
+    "name": "浙能电力",
+    "market": "SH",
+    "price": 5.47,
+    "changePercent": 0.367,
+    "turnover": 235672130,
+    "volume": 42942300,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600025",
+    "name": "华能水电",
+    "market": "SH",
+    "price": 9.52,
+    "changePercent": -0.73,
+    "turnover": 204630483,
+    "volume": 21479209,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600028",
+    "name": "中国石化",
+    "market": "SH",
+    "price": 5.82,
+    "changePercent": -0.342,
+    "turnover": 641688064,
+    "volume": 110231442,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600029",
+    "name": "南方航空",
+    "market": "SH",
+    "price": 5.82,
+    "changePercent": 0,
+    "turnover": 559859271,
+    "volume": 95826478,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600030",
+    "name": "中信证券",
+    "market": "SH",
+    "price": 25.97,
+    "changePercent": 7.536,
+    "turnover": 10192840941,
+    "volume": 393394511,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600031",
+    "name": "三一重工",
+    "market": "SH",
+    "price": 20.67,
+    "changePercent": 0.048,
+    "turnover": 928182800,
+    "volume": 44655271,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600036",
+    "name": "招商银行",
+    "market": "SH",
+    "price": 39.22,
+    "changePercent": -0.102,
+    "turnover": 1849674976,
+    "volume": 47156244,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600039",
+    "name": "四川路桥",
+    "market": "SH",
+    "price": 9.44,
+    "changePercent": 0.319,
+    "turnover": 128108580,
+    "volume": 13582585,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600048",
+    "name": "保利发展",
+    "market": "SH",
+    "price": 5.6,
+    "changePercent": 0.539,
+    "turnover": 418159534,
+    "volume": 74435209,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600050",
+    "name": "中国联通",
+    "market": "SH",
+    "price": 4.56,
+    "changePercent": 0.885,
+    "turnover": 533851482,
+    "volume": 116880387,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600061",
+    "name": "国投资本",
+    "market": "SH",
+    "price": 6.94,
+    "changePercent": 2.511,
+    "turnover": 356559571,
+    "volume": 51148059,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600085",
+    "name": "同仁堂",
+    "market": "SH",
+    "price": 27.76,
+    "changePercent": 0.471,
+    "turnover": 111187593,
+    "volume": 4000704,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600089",
+    "name": "特变电工",
+    "market": "SH",
+    "price": 27.22,
+    "changePercent": 1.833,
+    "turnover": 3564728320,
+    "volume": 131364109,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600104",
+    "name": "上汽集团",
+    "market": "SH",
+    "price": 14.15,
+    "changePercent": 0.927,
+    "turnover": 545476449,
+    "volume": 38514767,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600111",
+    "name": "北方稀土",
+    "market": "SH",
+    "price": 51.95,
+    "changePercent": 0.29,
+    "turnover": 3723308035,
+    "volume": 71478443,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600115",
+    "name": "中国东航",
+    "market": "SH",
+    "price": 4.45,
+    "changePercent": -3.471,
+    "turnover": 999261147,
+    "volume": 221039787,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600132",
+    "name": "重庆啤酒",
+    "market": "SH",
+    "price": 55.16,
+    "changePercent": -0.809,
+    "turnover": 194094779,
+    "volume": 3494789,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600150",
+    "name": "中国船舶",
+    "market": "SH",
+    "price": 32.68,
+    "changePercent": 1.396,
+    "turnover": 1697429685,
+    "volume": 51883767,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600176",
+    "name": "中国巨石",
+    "market": "SH",
+    "price": 29.24,
+    "changePercent": 4.429,
+    "turnover": 2988095949,
+    "volume": 102741191,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600183",
+    "name": "生益科技",
+    "market": "SH",
+    "price": 61.75,
+    "changePercent": 4.307,
+    "turnover": 3252935886,
+    "volume": 53323855,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600188",
+    "name": "兖矿能源",
+    "market": "SH",
+    "price": 19.26,
+    "changePercent": 1.636,
+    "turnover": 747598189,
+    "volume": 39169124,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600196",
+    "name": "复星医药",
+    "market": "SH",
+    "price": 26.51,
+    "changePercent": -0.188,
+    "turnover": 367298932,
+    "volume": 13828358,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600219",
+    "name": "南山铝业",
+    "market": "SH",
+    "price": 6.25,
+    "changePercent": -1.108,
+    "turnover": 900912353,
+    "volume": 143342114,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600233",
+    "name": "圆通速递",
+    "market": "SH",
+    "price": 20.47,
+    "changePercent": 2.761,
+    "turnover": 377766563,
+    "volume": 18633627,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600276",
+    "name": "恒瑞医药",
+    "market": "SH",
+    "price": 57.09,
+    "changePercent": 0.228,
+    "turnover": 2989495685,
+    "volume": 52082406,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600309",
+    "name": "万华化学",
+    "market": "SH",
+    "price": 89.08,
+    "changePercent": 1.701,
+    "turnover": 2274794489,
+    "volume": 25628883,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600332",
+    "name": "白云山",
+    "market": "SH",
+    "price": 22.9,
+    "changePercent": 0.219,
+    "turnover": 156663747,
+    "volume": 6837529,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600346",
+    "name": "恒力石化",
+    "market": "SH",
+    "price": 23.11,
+    "changePercent": -1.366,
+    "turnover": 514213579,
+    "volume": 22132945,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600362",
+    "name": "江西铜业",
+    "market": "SH",
+    "price": 45,
+    "changePercent": -0.111,
+    "turnover": 1058731643,
+    "volume": 23424778,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600372",
+    "name": "中航机载",
+    "market": "SH",
+    "price": 13.01,
+    "changePercent": 0.697,
+    "turnover": 402874114,
+    "volume": 30879489,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600406",
+    "name": "国电南瑞",
+    "market": "SH",
+    "price": 26.43,
+    "changePercent": 1.81,
+    "turnover": 1381522582,
+    "volume": 52330320,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600426",
+    "name": "华鲁恒升",
+    "market": "SH",
+    "price": 38.14,
+    "changePercent": -1.574,
+    "turnover": 590271083,
+    "volume": 15416895,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600436",
+    "name": "片仔癀",
+    "market": "SH",
+    "price": 150.72,
+    "changePercent": -0.113,
+    "turnover": 270318080,
+    "volume": 1792560,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600438",
+    "name": "通威股份",
+    "market": "SH",
+    "price": 16.34,
+    "changePercent": 1.998,
+    "turnover": 524198413,
+    "volume": 32092340,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600460",
+    "name": "士兰微",
+    "market": "SH",
+    "price": 26.65,
+    "changePercent": 1.64,
+    "turnover": 566335809,
+    "volume": 21248783,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600489",
+    "name": "中金黄金",
+    "market": "SH",
+    "price": 27.46,
+    "changePercent": -1.152,
+    "turnover": 1279448743,
+    "volume": 46139396,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600515",
+    "name": "海南机场",
+    "market": "SH",
+    "price": 3.64,
+    "changePercent": 0.831,
+    "turnover": 168553108,
+    "volume": 46211539,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600519",
+    "name": "贵州茅台",
+    "market": "SH",
+    "price": 1456.84,
+    "changePercent": -0.25,
+    "turnover": 3810725028,
+    "volume": 2627756,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600547",
+    "name": "山东黄金",
+    "market": "SH",
+    "price": 40.35,
+    "changePercent": -2.229,
+    "turnover": 1659538232,
+    "volume": 40823593,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600570",
+    "name": "恒生电子",
+    "market": "SH",
+    "price": 26.92,
+    "changePercent": 3.658,
+    "turnover": 1058583653,
+    "volume": 39528897,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600584",
+    "name": "长电科技",
+    "market": "SH",
+    "price": 43,
+    "changePercent": 2.601,
+    "turnover": 2492569775,
+    "volume": 57628133,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600585",
+    "name": "海螺水泥",
+    "market": "SH",
+    "price": 22.84,
+    "changePercent": -0.087,
+    "turnover": 332333540,
+    "volume": 14487225,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600588",
+    "name": "用友网络",
+    "market": "SH",
+    "price": 12.05,
+    "changePercent": 1.688,
+    "turnover": 354765610,
+    "volume": 29401872,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600600",
+    "name": "青岛啤酒",
+    "market": "SH",
+    "price": 62.44,
+    "changePercent": -0.16,
+    "turnover": 310319743,
+    "volume": 4966803,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600606",
+    "name": "绿地控股",
+    "market": "SH",
+    "price": 1.47,
+    "changePercent": 0.685,
+    "turnover": 94242825,
+    "volume": 63743371,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600660",
+    "name": "福耀玻璃",
+    "market": "SH",
+    "price": 57.58,
+    "changePercent": -0.173,
+    "turnover": 477539332,
+    "volume": 8297529,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600674",
+    "name": "川投能源",
+    "market": "SH",
+    "price": 14.62,
+    "changePercent": -0.273,
+    "turnover": 374459081,
+    "volume": 25581200,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600690",
+    "name": "海尔智家",
+    "market": "SH",
+    "price": 20.9,
+    "changePercent": 0.723,
+    "turnover": 838598689,
+    "volume": 40095022,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600732",
+    "name": "爱旭股份",
+    "market": "SH",
+    "price": 15.37,
+    "changePercent": 6.959,
+    "turnover": 1397953997,
+    "volume": 91717094,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600741",
+    "name": "华域汽车",
+    "market": "SH",
+    "price": 20.43,
+    "changePercent": -0.632,
+    "turnover": 268564931,
+    "volume": 13095413,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600745",
+    "name": "闻泰科技",
+    "market": "SH",
+    "price": 31.69,
+    "changePercent": 0.891,
+    "turnover": 471744290,
+    "volume": 14823824,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600754",
+    "name": "锦江酒店",
+    "market": "SH",
+    "price": 27.5,
+    "changePercent": -0.218,
+    "turnover": 247865727,
+    "volume": 8981711,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600760",
+    "name": "中航沈飞",
+    "market": "SH",
+    "price": 48.78,
+    "changePercent": 2.05,
+    "turnover": 799688145,
+    "volume": 16448789,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600795",
+    "name": "国电电力",
+    "market": "SH",
+    "price": 4.81,
+    "changePercent": -1.232,
+    "turnover": 402021940,
+    "volume": 83168075,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600803",
+    "name": "新奥股份",
+    "market": "SH",
+    "price": 20.76,
+    "changePercent": -1.143,
+    "turnover": 208808919,
+    "volume": 10040508,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600809",
+    "name": "山西汾酒",
+    "market": "SH",
+    "price": 138.61,
+    "changePercent": -0.502,
+    "turnover": 847477892,
+    "volume": 6090230,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600837",
+    "name": "海通证券",
+    "market": "SH",
+    "price": 10.41,
+    "changePercent": 0,
+    "turnover": 0,
+    "volume": 0,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600845",
+    "name": "宝信软件",
+    "market": "SH",
+    "price": 22.5,
+    "changePercent": -1.055,
+    "turnover": 296854092,
+    "volume": 13087379,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600875",
+    "name": "东方电气",
+    "market": "SH",
+    "price": 39.55,
+    "changePercent": 3.237,
+    "turnover": 4499804515,
+    "volume": 113511202,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600886",
+    "name": "国投电力",
+    "market": "SH",
+    "price": 13.39,
+    "changePercent": -0.52,
+    "turnover": 190930523,
+    "volume": 14230242,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600887",
+    "name": "伊利股份",
+    "market": "SH",
+    "price": 26.24,
+    "changePercent": 0.459,
+    "turnover": 601708730,
+    "volume": 22840654,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600893",
+    "name": "航发动力",
+    "market": "SH",
+    "price": 51.6,
+    "changePercent": 4.158,
+    "turnover": 2134099135,
+    "volume": 41501823,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600900",
+    "name": "长江电力",
+    "market": "SH",
+    "price": 26.39,
+    "changePercent": 0,
+    "turnover": 1497899434,
+    "volume": 56760420,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600905",
+    "name": "三峡能源",
+    "market": "SH",
+    "price": 4.1,
+    "changePercent": 0,
+    "turnover": 388445731,
+    "volume": 94792953,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600918",
+    "name": "中泰证券",
+    "market": "SH",
+    "price": 6.09,
+    "changePercent": 1.669,
+    "turnover": 248681444,
+    "volume": 40555733,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600919",
+    "name": "江苏银行",
+    "market": "SH",
+    "price": 10.79,
+    "changePercent": -0.185,
+    "turnover": 509663844,
+    "volume": 47199776,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600926",
+    "name": "杭州银行",
+    "market": "SH",
+    "price": 17.15,
+    "changePercent": 0.117,
+    "turnover": 311393079,
+    "volume": 18180869,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600938",
+    "name": "中国海油",
+    "market": "SH",
+    "price": 38.13,
+    "changePercent": -0.47,
+    "turnover": 1462851207,
+    "volume": 38339951,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600941",
+    "name": "中国移动",
+    "market": "SH",
+    "price": 94.1,
+    "changePercent": 0.491,
+    "turnover": 608566087,
+    "volume": 6480524,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600958",
+    "name": "东方证券",
+    "market": "SH",
+    "price": 9.3,
+    "changePercent": 2.649,
+    "turnover": 828283806,
+    "volume": 88610902,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600989",
+    "name": "宝丰能源",
+    "market": "SH",
+    "price": 29.89,
+    "changePercent": 0.877,
+    "turnover": 1957367677,
+    "volume": 66136450,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "600999",
+    "name": "招商证券",
+    "market": "SH",
+    "price": 15.89,
+    "changePercent": 2.055,
+    "turnover": 922824613,
+    "volume": 57717841,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601006",
+    "name": "大秦铁路",
+    "market": "SH",
+    "price": 5.21,
+    "changePercent": 0.774,
+    "turnover": 366844492,
+    "volume": 70729564,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601009",
+    "name": "南京银行",
+    "market": "SH",
+    "price": 10.91,
+    "changePercent": -0.998,
+    "turnover": 363803155,
+    "volume": 33144668,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601012",
+    "name": "隆基绿能",
+    "market": "SH",
+    "price": 17.16,
+    "changePercent": 1.418,
+    "turnover": 1740449698,
+    "volume": 101481985,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601021",
+    "name": "春秋航空",
+    "market": "SH",
+    "price": 47.18,
+    "changePercent": -0.841,
+    "turnover": 203040763,
+    "volume": 4287012,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601059",
+    "name": "信达证券",
+    "market": "SH",
+    "price": 16.85,
+    "changePercent": 1.874,
+    "turnover": 201099440,
+    "volume": 11887816,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601066",
+    "name": "中信建投",
+    "market": "SH",
+    "price": 21.88,
+    "changePercent": 2.482,
+    "turnover": 463263393,
+    "volume": 20981637,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601088",
+    "name": "中国神华",
+    "market": "SH",
+    "price": 46.35,
+    "changePercent": -0.94,
+    "turnover": 1043441438,
+    "volume": 22529591,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601100",
+    "name": "恒立液压",
+    "market": "SH",
+    "price": 101.89,
+    "changePercent": 0.682,
+    "turnover": 799141488,
+    "volume": 7795855,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601111",
+    "name": "中国国航",
+    "market": "SH",
+    "price": 6.96,
+    "changePercent": -0.571,
+    "turnover": 464285033,
+    "volume": 66307609,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601117",
+    "name": "中国化学",
+    "market": "SH",
+    "price": 9.07,
+    "changePercent": 0.11,
+    "turnover": 808915762,
+    "volume": 88728562,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601138",
+    "name": "工业富联",
+    "market": "SH",
+    "price": 56.91,
+    "changePercent": 3.435,
+    "turnover": 9287324541,
+    "volume": 164411228,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601155",
+    "name": "新城控股",
+    "market": "SH",
+    "price": 13.97,
+    "changePercent": 0.648,
+    "turnover": 139272281,
+    "volume": 9933880,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601166",
+    "name": "兴业银行",
+    "market": "SH",
+    "price": 18.57,
+    "changePercent": -0.161,
+    "turnover": 957907913,
+    "volume": 51574084,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601169",
+    "name": "北京银行",
+    "market": "SH",
+    "price": 5.39,
+    "changePercent": -0.185,
+    "turnover": 302253382,
+    "volume": 55870068,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601186",
+    "name": "中国铁建",
+    "market": "SH",
+    "price": 6.99,
+    "changePercent": 0.287,
+    "turnover": 225549095,
+    "volume": 32217362,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601211",
+    "name": "国泰海通",
+    "market": "SH",
+    "price": 17.14,
+    "changePercent": 4.321,
+    "turnover": 3392768532,
+    "volume": 198250976,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601225",
+    "name": "陕西煤业",
+    "market": "SH",
+    "price": 25.17,
+    "changePercent": -0.396,
+    "turnover": 631424596,
+    "volume": 24943093,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601229",
+    "name": "上海银行",
+    "market": "SH",
+    "price": 9.58,
+    "changePercent": -0.416,
+    "turnover": 296189337,
+    "volume": 30857623,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601236",
+    "name": "红塔证券",
+    "market": "SH",
+    "price": 7.75,
+    "changePercent": 2.243,
+    "turnover": 182368967,
+    "volume": 23458461,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601238",
+    "name": "广汽集团",
+    "market": "SH",
+    "price": 7.27,
+    "changePercent": 1.395,
+    "turnover": 99436353,
+    "volume": 13721518,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601288",
+    "name": "农业银行",
+    "market": "SH",
+    "price": 6.58,
+    "changePercent": -0.303,
+    "turnover": 1162970528,
+    "volume": 177102340,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601318",
+    "name": "中国平安",
+    "market": "SH",
+    "price": 58.93,
+    "changePercent": 0.323,
+    "turnover": 3308345519,
+    "volume": 55806449,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601319",
+    "name": "中国人保",
+    "market": "SH",
+    "price": 7.48,
+    "changePercent": 1.081,
+    "turnover": 406263509,
+    "volume": 54057715,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601328",
+    "name": "交通银行",
+    "market": "SH",
+    "price": 6.8,
+    "changePercent": -0.585,
+    "turnover": 602904359,
+    "volume": 88477942,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601336",
+    "name": "新华保险",
+    "market": "SH",
+    "price": 62.13,
+    "changePercent": 1.619,
+    "turnover": 1217086456,
+    "volume": 19470116,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601360",
+    "name": "三六零",
+    "market": "SH",
+    "price": 10.9,
+    "changePercent": 1.49,
+    "turnover": 792225083,
+    "volume": 72446037,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601377",
+    "name": "兴业证券",
+    "market": "SH",
+    "price": 6.02,
+    "changePercent": 3.614,
+    "turnover": 1150803362,
+    "volume": 189484253,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601390",
+    "name": "中国中铁",
+    "market": "SH",
+    "price": 5.26,
+    "changePercent": 0.19,
+    "turnover": 609141985,
+    "volume": 115365355,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601398",
+    "name": "工商银行",
+    "market": "SH",
+    "price": 7.31,
+    "changePercent": -0.273,
+    "turnover": 1190748994,
+    "volume": 162867771,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601600",
+    "name": "中国铝业",
+    "market": "SH",
+    "price": 12.37,
+    "changePercent": -3.132,
+    "turnover": 3530790017,
+    "volume": 282467543,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601601",
+    "name": "中国太保",
+    "market": "SH",
+    "price": 38.61,
+    "changePercent": 0.836,
+    "turnover": 1284349577,
+    "volume": 33121303,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601607",
+    "name": "上海医药",
+    "market": "SH",
+    "price": 17.14,
+    "changePercent": 0.293,
+    "turnover": 156203636,
+    "volume": 9103157,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601615",
+    "name": "明阳智能",
+    "market": "SH",
+    "price": 16.55,
+    "changePercent": 1.347,
+    "turnover": 1066885711,
+    "volume": 63633675,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601618",
+    "name": "中国中冶",
+    "market": "SH",
+    "price": 2.98,
+    "changePercent": 0.337,
+    "turnover": 205248112,
+    "volume": 68669713,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601628",
+    "name": "中国人寿",
+    "market": "SH",
+    "price": 37.82,
+    "changePercent": 2.355,
+    "turnover": 933311245,
+    "volume": 24617463,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601633",
+    "name": "长城汽车",
+    "market": "SH",
+    "price": 21.26,
+    "changePercent": 2.705,
+    "turnover": 424164831,
+    "volume": 20101385,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601658",
+    "name": "邮储银行",
+    "market": "SH",
+    "price": 5,
+    "changePercent": -0.398,
+    "turnover": 378935851,
+    "volume": 75644822,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601668",
+    "name": "中国建筑",
+    "market": "SH",
+    "price": 4.96,
+    "changePercent": 0,
+    "turnover": 604813754,
+    "volume": 121648100,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601669",
+    "name": "中国电建",
+    "market": "SH",
+    "price": 5.68,
+    "changePercent": -0.176,
+    "turnover": 1041698419,
+    "volume": 182984551,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601688",
+    "name": "华泰证券",
+    "market": "SH",
+    "price": 18.79,
+    "changePercent": 4.796,
+    "turnover": 3034985120,
+    "volume": 161240464,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601689",
+    "name": "拓普集团",
+    "market": "SH",
+    "price": 60.7,
+    "changePercent": 4.063,
+    "turnover": 1868783176,
+    "volume": 30889277,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601698",
+    "name": "中国卫通",
+    "market": "SH",
+    "price": 32.73,
+    "changePercent": 0.553,
+    "turnover": 896613807,
+    "volume": 27239684,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601699",
+    "name": "潞安环能",
+    "market": "SH",
+    "price": 13.38,
+    "changePercent": 2.529,
+    "turnover": 378184479,
+    "volume": 28184796,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601728",
+    "name": "中国电信",
+    "market": "SH",
+    "price": 5.8,
+    "changePercent": 1.045,
+    "turnover": 675978882,
+    "volume": 116723222,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601766",
+    "name": "中国中车",
+    "market": "SH",
+    "price": 6.31,
+    "changePercent": 2.104,
+    "turnover": 839512339,
+    "volume": 133583883,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601788",
+    "name": "光大证券",
+    "market": "SH",
+    "price": 15.68,
+    "changePercent": 2.35,
+    "turnover": 505842224,
+    "volume": 32084512,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601799",
+    "name": "星宇股份",
+    "market": "SH",
+    "price": 129.21,
+    "changePercent": 2.825,
+    "turnover": 387391254,
+    "volume": 2996491,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601800",
+    "name": "中国交建",
+    "market": "SH",
+    "price": 7.6,
+    "changePercent": 0.529,
+    "turnover": 102993553,
+    "volume": 13549548,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601808",
+    "name": "中海油服",
+    "market": "SH",
+    "price": 15.81,
+    "changePercent": 0.637,
+    "turnover": 313777076,
+    "volume": 19877650,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601816",
+    "name": "京沪高铁",
+    "market": "SH",
+    "price": 4.96,
+    "changePercent": -0.601,
+    "turnover": 479520125,
+    "volume": 96331588,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601818",
+    "name": "光大银行",
+    "market": "SH",
+    "price": 3.2,
+    "changePercent": 0.313,
+    "turnover": 269406230,
+    "volume": 84247682,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601838",
+    "name": "成都银行",
+    "market": "SH",
+    "price": 17.44,
+    "changePercent": 1.101,
+    "turnover": 434353292,
+    "volume": 24914749,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601857",
+    "name": "中国石油",
+    "market": "SH",
+    "price": 11.98,
+    "changePercent": -0.992,
+    "turnover": 1669936246,
+    "volume": 139192894,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601865",
+    "name": "福莱特",
+    "market": "SH",
+    "price": 13.98,
+    "changePercent": 2.343,
+    "turnover": 287913283,
+    "volume": 20623922,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601868",
+    "name": "中国能建",
+    "market": "SH",
+    "price": 2.84,
+    "changePercent": -0.699,
+    "turnover": 1327489490,
+    "volume": 465066894,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601872",
+    "name": "招商轮船",
+    "market": "SH",
+    "price": 19.04,
+    "changePercent": -3.595,
+    "turnover": 3797735826,
+    "volume": 199142434,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601877",
+    "name": "正泰电器",
+    "market": "SH",
+    "price": 33.58,
+    "changePercent": 2.534,
+    "turnover": 907632791,
+    "volume": 27039783,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601878",
+    "name": "浙商证券",
+    "market": "SH",
+    "price": 9.67,
+    "changePercent": 2.328,
+    "turnover": 414657877,
+    "volume": 42718313,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601881",
+    "name": "中国银河",
+    "market": "SH",
+    "price": 13.02,
+    "changePercent": 2.844,
+    "turnover": 837610598,
+    "volume": 63913578,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601888",
+    "name": "中国中免",
+    "market": "SH",
+    "price": 69.34,
+    "changePercent": 2.136,
+    "turnover": 1320977020,
+    "volume": 19158528,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601898",
+    "name": "中煤能源",
+    "market": "SH",
+    "price": 17.06,
+    "changePercent": -1.728,
+    "turnover": 554374655,
+    "volume": 32289440,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601899",
+    "name": "紫金矿业",
+    "market": "SH",
+    "price": 33.88,
+    "changePercent": -0.059,
+    "turnover": 6582507578,
+    "volume": 193565829,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601901",
+    "name": "方正证券",
+    "market": "SH",
+    "price": 7.14,
+    "changePercent": 2.882,
+    "turnover": 732496001,
+    "volume": 102538697,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601916",
+    "name": "浙商银行",
+    "market": "SH",
+    "price": 2.97,
+    "changePercent": 0,
+    "turnover": 135501728,
+    "volume": 45524818,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601919",
+    "name": "中远海控",
+    "market": "SH",
+    "price": 15.21,
+    "changePercent": 0.066,
+    "turnover": 839502049,
+    "volume": 54863380,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601939",
+    "name": "建设银行",
+    "market": "SH",
+    "price": 9.21,
+    "changePercent": -0.647,
+    "turnover": 377328271,
+    "volume": 40953486,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601985",
+    "name": "中国核电",
+    "market": "SH",
+    "price": 8.71,
+    "changePercent": 0.115,
+    "turnover": 663143672,
+    "volume": 76198197,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601988",
+    "name": "中国银行",
+    "market": "SH",
+    "price": 5.65,
+    "changePercent": -0.703,
+    "turnover": 842135858,
+    "volume": 149280458,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601989",
+    "name": "中国重工",
+    "market": "SH",
+    "price": 5.1,
+    "changePercent": 0,
+    "turnover": 0,
+    "volume": 0,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601995",
+    "name": "中金公司",
+    "market": "SH",
+    "price": 33.24,
+    "changePercent": 2.403,
+    "turnover": 857655031,
+    "volume": 25690213,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "601998",
+    "name": "中信银行",
+    "market": "SH",
+    "price": 8.19,
+    "changePercent": -0.607,
+    "turnover": 208771170,
+    "volume": 25463647,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603019",
+    "name": "中科曙光",
+    "market": "SH",
+    "price": 85.92,
+    "changePercent": 3.145,
+    "turnover": 3506737207,
+    "volume": 40976794,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603195",
+    "name": "公牛集团",
+    "market": "SH",
+    "price": 41.31,
+    "changePercent": -0.506,
+    "turnover": 67325625,
+    "volume": 1622220,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603259",
+    "name": "药明康德",
+    "market": "SH",
+    "price": 106.72,
+    "changePercent": 0.499,
+    "turnover": 3012967963,
+    "volume": 28268113,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603260",
+    "name": "合盛硅业",
+    "market": "SH",
+    "price": 42.57,
+    "changePercent": 1.068,
+    "turnover": 309831609,
+    "volume": 7256736,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603288",
+    "name": "海天味业",
+    "market": "SH",
+    "price": 41.45,
+    "changePercent": 0.729,
+    "turnover": 580516593,
+    "volume": 13983905,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603290",
+    "name": "斯达半导",
+    "market": "SH",
+    "price": 101.15,
+    "changePercent": 1.628,
+    "turnover": 364316090,
+    "volume": 3608700,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603369",
+    "name": "今世缘",
+    "market": "SH",
+    "price": 26.31,
+    "changePercent": 1.115,
+    "turnover": 145080335,
+    "volume": 5515781,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603392",
+    "name": "万泰生物",
+    "market": "SH",
+    "price": 39.06,
+    "changePercent": 0.774,
+    "turnover": 97669851,
+    "volume": 2486920,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603486",
+    "name": "科沃斯",
+    "market": "SH",
+    "price": 62.41,
+    "changePercent": 2.194,
+    "turnover": 234156159,
+    "volume": 3760340,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603501",
+    "name": "豪威集团",
+    "market": "SH",
+    "price": 95.74,
+    "changePercent": 1.592,
+    "turnover": 1200191655,
+    "volume": 12507661,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603659",
+    "name": "璞泰来",
+    "market": "SH",
+    "price": 33.69,
+    "changePercent": 5.578,
+    "turnover": 2752056397,
+    "volume": 82252723,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603799",
+    "name": "华友钴业",
+    "market": "SH",
+    "price": 61.65,
+    "changePercent": 3.613,
+    "turnover": 4460599997,
+    "volume": 72887344,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603806",
+    "name": "福斯特",
+    "market": "SH",
+    "price": 17.91,
+    "changePercent": 1.015,
+    "turnover": 772008802,
+    "volume": 43345134,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603833",
+    "name": "欧派家居",
+    "market": "SH",
+    "price": 52.73,
+    "changePercent": 0.553,
+    "turnover": 76018018,
+    "volume": 1444724,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603899",
+    "name": "晨光股份",
+    "market": "SH",
+    "price": 25.87,
+    "changePercent": 0.544,
+    "turnover": 45808937,
+    "volume": 1770300,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603986",
+    "name": "兆易创新",
+    "market": "SH",
+    "price": 267.34,
+    "changePercent": 6.727,
+    "turnover": 12675418446,
+    "volume": 48196575,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "603993",
+    "name": "洛阳钼业",
+    "market": "SH",
+    "price": 19.03,
+    "changePercent": -0.471,
+    "turnover": 3900465326,
+    "volume": 204560480,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "605117",
+    "name": "德业股份",
+    "market": "SH",
+    "price": 139.6,
+    "changePercent": 9.999,
+    "turnover": 1719727760,
+    "volume": 12369451,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "605499",
+    "name": "东鹏饮料",
+    "market": "SH",
+    "price": 200.2,
+    "changePercent": -0.699,
+    "turnover": 589177042,
+    "volume": 2932716,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688008",
+    "name": "澜起科技",
+    "market": "SH",
+    "price": 144.43,
+    "changePercent": 3.78,
+    "turnover": 4976151857,
+    "volume": 34550196,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688012",
+    "name": "中微公司",
+    "market": "SH",
+    "price": 326.01,
+    "changePercent": 1.466,
+    "turnover": 2465097288,
+    "volume": 7531386,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688036",
+    "name": "传音控股",
+    "market": "SH",
+    "price": 52.8,
+    "changePercent": 1.208,
+    "turnover": 276262765,
+    "volume": 5215763,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688041",
+    "name": "海光信息",
+    "market": "SH",
+    "price": 232.48,
+    "changePercent": 2.414,
+    "turnover": 5848751767,
+    "volume": 25038170,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688065",
+    "name": "凯赛生物",
+    "market": "SH",
+    "price": 48.77,
+    "changePercent": 0.744,
+    "turnover": 147839944,
+    "volume": 3022415,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688111",
+    "name": "金山办公",
+    "market": "SH",
+    "price": 237.32,
+    "changePercent": 1.771,
+    "turnover": 1135438873,
+    "volume": 4761288,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688126",
+    "name": "沪硅产业",
+    "market": "SH",
+    "price": 17.8,
+    "changePercent": 1.656,
+    "turnover": 354261986,
+    "volume": 19845761,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688187",
+    "name": "时代电气",
+    "market": "SH",
+    "price": 51.28,
+    "changePercent": 0.905,
+    "turnover": 218704454,
+    "volume": 4279860,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688223",
+    "name": "晶科能源",
+    "market": "SH",
+    "price": 6.56,
+    "changePercent": 1.863,
+    "turnover": 800088296,
+    "volume": 121536782,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688256",
+    "name": "寒武纪",
+    "market": "SH",
+    "price": 1204,
+    "changePercent": 0.501,
+    "turnover": 8845051608,
+    "volume": 7351679,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688271",
+    "name": "联影医疗",
+    "market": "SH",
+    "price": 114,
+    "changePercent": 1.073,
+    "turnover": 434342376,
+    "volume": 3816077,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688303",
+    "name": "大全能源",
+    "market": "SH",
+    "price": 20.8,
+    "changePercent": 1.861,
+    "turnover": 184763097,
+    "volume": 8874770,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688363",
+    "name": "华熙生物",
+    "market": "SH",
+    "price": 42.3,
+    "changePercent": 0.642,
+    "turnover": 67776027,
+    "volume": 1598879,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688396",
+    "name": "华润微",
+    "market": "SH",
+    "price": 49.45,
+    "changePercent": -0.162,
+    "turnover": 919657318,
+    "volume": 18538102,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688561",
+    "name": "奇安信",
+    "market": "SH",
+    "price": 30.15,
+    "changePercent": 1.652,
+    "turnover": 121858394,
+    "volume": 4029230,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688599",
+    "name": "天合光能",
+    "market": "SH",
+    "price": 16.16,
+    "changePercent": 2.408,
+    "turnover": 475113870,
+    "volume": 29335210,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "688981",
+    "name": "中芯国际",
+    "market": "SH",
+    "price": 101.57,
+    "changePercent": 1.855,
+    "turnover": 3665245929,
+    "volume": 36032636,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000001",
+    "name": "平安银行",
+    "market": "SZ",
+    "price": 11.11,
+    "changePercent": 0.09,
+    "turnover": 459177701,
+    "volume": 41353093,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000002",
+    "name": "万 科Ａ",
+    "market": "SZ",
+    "price": 3.9,
+    "changePercent": 0.775,
+    "turnover": 263969323,
+    "volume": 67542568,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000063",
+    "name": "中兴通讯",
+    "market": "SZ",
+    "price": 35.9,
+    "changePercent": 0.956,
+    "turnover": 4032672452,
+    "volume": 112870525,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000069",
+    "name": "华侨城Ａ",
+    "market": "SZ",
+    "price": 2.24,
+    "changePercent": 2.283,
+    "turnover": 83200111,
+    "volume": 37285157,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000100",
+    "name": "TCL科技",
+    "market": "SZ",
+    "price": 4.36,
+    "changePercent": 1.632,
+    "turnover": 1379853068,
+    "volume": 315928942,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000157",
+    "name": "中联重科",
+    "market": "SZ",
+    "price": 8.78,
+    "changePercent": 0.228,
+    "turnover": 501812138,
+    "volume": 56863130,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000166",
+    "name": "申万宏源",
+    "market": "SZ",
+    "price": 4.73,
+    "changePercent": 1.94,
+    "turnover": 632739504,
+    "volume": 133100805,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000301",
+    "name": "东方盛虹",
+    "market": "SZ",
+    "price": 11.37,
+    "changePercent": 1.518,
+    "turnover": 191635593,
+    "volume": 17010673,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000333",
+    "name": "美的集团",
+    "market": "SZ",
+    "price": 76.43,
+    "changePercent": -0.118,
+    "turnover": 1708949369,
+    "volume": 22407228,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000338",
+    "name": "潍柴动力",
+    "market": "SZ",
+    "price": 27.04,
+    "changePercent": 4.08,
+    "turnover": 3005709461,
+    "volume": 112020281,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000408",
+    "name": "藏格矿业",
+    "market": "SZ",
+    "price": 83.39,
+    "changePercent": -0.821,
+    "turnover": 748347992,
+    "volume": 8938360,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000425",
+    "name": "徐工机械",
+    "market": "SZ",
+    "price": 10.67,
+    "changePercent": 0.66,
+    "turnover": 726660457,
+    "volume": 67999400,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000538",
+    "name": "云南白药",
+    "market": "SZ",
+    "price": 54.97,
+    "changePercent": -0.236,
+    "turnover": 347278116,
+    "volume": 6309997,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000568",
+    "name": "泸州老窖",
+    "market": "SZ",
+    "price": 102.43,
+    "changePercent": -0.36,
+    "turnover": 737168159,
+    "volume": 7181555,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000596",
+    "name": "古井贡酒",
+    "market": "SZ",
+    "price": 103.83,
+    "changePercent": 1.002,
+    "turnover": 202088429,
+    "volume": 1946910,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000617",
+    "name": "中油资本",
+    "market": "SZ",
+    "price": 10.4,
+    "changePercent": 0.096,
+    "turnover": 4104072537,
+    "volume": 401711492,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000625",
+    "name": "长安汽车",
+    "market": "SZ",
+    "price": 10.14,
+    "changePercent": 1.198,
+    "turnover": 600221648,
+    "volume": 59399462,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000651",
+    "name": "格力电器",
+    "market": "SZ",
+    "price": 37.37,
+    "changePercent": 0.134,
+    "turnover": 547320054,
+    "volume": 14650785,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000661",
+    "name": "长春高新",
+    "market": "SZ",
+    "price": 86.09,
+    "changePercent": 1.116,
+    "turnover": 348207456,
+    "volume": 4033661,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000708",
+    "name": "中信特钢",
+    "market": "SZ",
+    "price": 17.01,
+    "changePercent": 0.591,
+    "turnover": 182363619,
+    "volume": 10714420,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000725",
+    "name": "京东方Ａ",
+    "market": "SZ",
+    "price": 4.06,
+    "changePercent": 1.247,
+    "turnover": 1514323468,
+    "volume": 373116668,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000733",
+    "name": "振华科技",
+    "market": "SZ",
+    "price": 46.4,
+    "changePercent": 1.133,
+    "turnover": 324694122,
+    "volume": 6981784,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000768",
+    "name": "中航西飞",
+    "market": "SZ",
+    "price": 24.52,
+    "changePercent": 1.912,
+    "turnover": 498450562,
+    "volume": 20372974,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000776",
+    "name": "广发证券",
+    "market": "SZ",
+    "price": 18.95,
+    "changePercent": 4.465,
+    "turnover": 1579154335,
+    "volume": 82931696,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000786",
+    "name": "北新建材",
+    "market": "SZ",
+    "price": 25.54,
+    "changePercent": -1.237,
+    "turnover": 395175748,
+    "volume": 15391166,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000792",
+    "name": "盐湖股份",
+    "market": "SZ",
+    "price": 37.47,
+    "changePercent": 0.187,
+    "turnover": 2910195523,
+    "volume": 77178373,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000800",
+    "name": "一汽解放",
+    "market": "SZ",
+    "price": 6.98,
+    "changePercent": 2.346,
+    "turnover": 170059338,
+    "volume": 24375542,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000858",
+    "name": "五 粮 液",
+    "market": "SZ",
+    "price": 102.38,
+    "changePercent": -0.214,
+    "turnover": 941959191,
+    "volume": 9191214,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000876",
+    "name": "新 希 望",
+    "market": "SZ",
+    "price": 8.37,
+    "changePercent": 0.24,
+    "turnover": 132706375,
+    "volume": 15836148,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000877",
+    "name": "天山股份",
+    "market": "SZ",
+    "price": 4.87,
+    "changePercent": 0.412,
+    "turnover": 42390228,
+    "volume": 8650100,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000895",
+    "name": "双汇发展",
+    "market": "SZ",
+    "price": 27.95,
+    "changePercent": 0.866,
+    "turnover": 204764495,
+    "volume": 7363706,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000938",
+    "name": "紫光股份",
+    "market": "SZ",
+    "price": 27.2,
+    "changePercent": 0.666,
+    "turnover": 3253417673,
+    "volume": 119867189,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000963",
+    "name": "华东医药",
+    "market": "SZ",
+    "price": 36.09,
+    "changePercent": 0.389,
+    "turnover": 353273438,
+    "volume": 9771718,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000977",
+    "name": "浪潮信息",
+    "market": "SZ",
+    "price": 68,
+    "changePercent": 4.503,
+    "turnover": 6913789781,
+    "volume": 102423260,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000983",
+    "name": "山西焦煤",
+    "market": "SZ",
+    "price": 6.46,
+    "changePercent": 0,
+    "turnover": 231805915,
+    "volume": 35866410,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "000999",
+    "name": "华润三九",
+    "market": "SZ",
+    "price": 27.54,
+    "changePercent": -0.542,
+    "turnover": 431882728,
+    "volume": 15661271,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "001289",
+    "name": "龙源电力",
+    "market": "SZ",
+    "price": 15.22,
+    "changePercent": 0.728,
+    "turnover": 129063931,
+    "volume": 8489568,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "001979",
+    "name": "招商蛇口",
+    "market": "SZ",
+    "price": 8.01,
+    "changePercent": 0.125,
+    "turnover": 357209818,
+    "volume": 44492647,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002001",
+    "name": "新 和 成",
+    "market": "SZ",
+    "price": 36.49,
+    "changePercent": -1.111,
+    "turnover": 1203561090,
+    "volume": 33064104,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002007",
+    "name": "华兰生物",
+    "market": "SZ",
+    "price": 14.92,
+    "changePercent": 1.428,
+    "turnover": 116772000,
+    "volume": 7837615,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002027",
+    "name": "分众传媒",
+    "market": "SZ",
+    "price": 6.46,
+    "changePercent": 2.54,
+    "turnover": 604467741,
+    "volume": 94191872,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002049",
+    "name": "紫光国微",
+    "market": "SZ",
+    "price": 69.61,
+    "changePercent": 1.65,
+    "turnover": 828014892,
+    "volume": 11871516,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002050",
+    "name": "三花智控",
+    "market": "SZ",
+    "price": 45.09,
+    "changePercent": 2.992,
+    "turnover": 4167192805,
+    "volume": 92425310,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002074",
+    "name": "国轩高科",
+    "market": "SZ",
+    "price": 38.81,
+    "changePercent": 10.006,
+    "turnover": 3920384038,
+    "volume": 101913381,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002129",
+    "name": "TCL中环",
+    "market": "SZ",
+    "price": 8.64,
+    "changePercent": 2.128,
+    "turnover": 548595976,
+    "volume": 63468535,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002142",
+    "name": "宁波银行",
+    "market": "SZ",
+    "price": 30.28,
+    "changePercent": 0.598,
+    "turnover": 460681250,
+    "volume": 15242077,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002179",
+    "name": "中航光电",
+    "market": "SZ",
+    "price": 37.17,
+    "changePercent": 0.786,
+    "turnover": 1911103121,
+    "volume": 51859174,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002180",
+    "name": "纳思达",
+    "market": "SZ",
+    "price": 16.96,
+    "changePercent": 1.984,
+    "turnover": 139994538,
+    "volume": 8240100,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002202",
+    "name": "金风科技",
+    "market": "SZ",
+    "price": 24.18,
+    "changePercent": 1.426,
+    "turnover": 4176901600,
+    "volume": 171378497,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002230",
+    "name": "科大讯飞",
+    "market": "SZ",
+    "price": 47.76,
+    "changePercent": 1.165,
+    "turnover": 1593187580,
+    "volume": 33270715,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002236",
+    "name": "大华股份",
+    "market": "SZ",
+    "price": 17.45,
+    "changePercent": 1.159,
+    "turnover": 536559456,
+    "volume": 30778556,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002241",
+    "name": "歌尔股份",
+    "market": "SZ",
+    "price": 24.47,
+    "changePercent": 3.293,
+    "turnover": 2444148231,
+    "volume": 100402282,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002252",
+    "name": "上海莱士",
+    "market": "SZ",
+    "price": 5.74,
+    "changePercent": 0.35,
+    "turnover": 105713798,
+    "volume": 18377820,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002271",
+    "name": "东方雨虹",
+    "market": "SZ",
+    "price": 15.72,
+    "changePercent": -0.569,
+    "turnover": 414827932,
+    "volume": 26074131,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002304",
+    "name": "洋河股份",
+    "market": "SZ",
+    "price": 50.3,
+    "changePercent": 0.761,
+    "turnover": 155300530,
+    "volume": 3090397,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002311",
+    "name": "海大集团",
+    "market": "SZ",
+    "price": 48.7,
+    "changePercent": -2.6,
+    "turnover": 738764452,
+    "volume": 15096099,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002352",
+    "name": "顺丰控股",
+    "market": "SZ",
+    "price": 37.41,
+    "changePercent": -0.32,
+    "turnover": 490351555,
+    "volume": 13075306,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002371",
+    "name": "北方华创",
+    "market": "SZ",
+    "price": 480.86,
+    "changePercent": 1.696,
+    "turnover": 2764202895,
+    "volume": 5751703,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002410",
+    "name": "广联达",
+    "market": "SZ",
+    "price": 11.37,
+    "changePercent": 1.427,
+    "turnover": 245210739,
+    "volume": 21528958,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002415",
+    "name": "海康威视",
+    "market": "SZ",
+    "price": 31.7,
+    "changePercent": 3.056,
+    "turnover": 1699517081,
+    "volume": 53861855,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002459",
+    "name": "晶澳科技",
+    "market": "SZ",
+    "price": 10.76,
+    "changePercent": 1.701,
+    "turnover": 468815091,
+    "volume": 43396662,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002460",
+    "name": "赣锋锂业",
+    "market": "SZ",
+    "price": 84.17,
+    "changePercent": 3.901,
+    "turnover": 7956253097,
+    "volume": 94627057,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002466",
+    "name": "天齐锂业",
+    "market": "SZ",
+    "price": 59.99,
+    "changePercent": 4.059,
+    "turnover": 4118296838,
+    "volume": 69256682,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002475",
+    "name": "立讯精密",
+    "market": "SZ",
+    "price": 58.98,
+    "changePercent": 7.061,
+    "turnover": 19013272915,
+    "volume": 331643655,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002493",
+    "name": "荣盛石化",
+    "market": "SZ",
+    "price": 12.64,
+    "changePercent": -0.079,
+    "turnover": 422106215,
+    "volume": 33370058,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002555",
+    "name": "三七互娱",
+    "market": "SZ",
+    "price": 22.9,
+    "changePercent": 2.141,
+    "turnover": 791967854,
+    "volume": 34519273,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002594",
+    "name": "比亚迪",
+    "market": "SZ",
+    "price": 101.8,
+    "changePercent": 2.797,
+    "turnover": 5411007421,
+    "volume": 53495522,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002601",
+    "name": "龙佰集团",
+    "market": "SZ",
+    "price": 17.73,
+    "changePercent": 0.624,
+    "turnover": 242477383,
+    "volume": 13616873,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002603",
+    "name": "以岭药业",
+    "market": "SZ",
+    "price": 16.77,
+    "changePercent": 1.513,
+    "turnover": 166894017,
+    "volume": 9980625,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002648",
+    "name": "卫星化学",
+    "market": "SZ",
+    "price": 28.83,
+    "changePercent": -0.035,
+    "turnover": 1000061775,
+    "volume": 34602112,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002709",
+    "name": "天赐材料",
+    "market": "SZ",
+    "price": 45.91,
+    "changePercent": 4.602,
+    "turnover": 5748191795,
+    "volume": 126693234,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002714",
+    "name": "牧原股份",
+    "market": "SZ",
+    "price": 42.92,
+    "changePercent": -2.009,
+    "turnover": 1653283898,
+    "volume": 38228003,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002736",
+    "name": "国信证券",
+    "market": "SZ",
+    "price": 11.85,
+    "changePercent": 4.313,
+    "turnover": 658865537,
+    "volume": 55595043,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002812",
+    "name": "恩捷股份",
+    "market": "SZ",
+    "price": 66.9,
+    "changePercent": 1.641,
+    "turnover": 2213697849,
+    "volume": 33193986,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002821",
+    "name": "凯莱英",
+    "market": "SZ",
+    "price": 121.31,
+    "changePercent": 0.049,
+    "turnover": 1414939142,
+    "volume": 11617791,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002841",
+    "name": "视源股份",
+    "market": "SZ",
+    "price": 34.28,
+    "changePercent": 2.727,
+    "turnover": 150297485,
+    "volume": 4402266,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002916",
+    "name": "深南电路",
+    "market": "SZ",
+    "price": 267.3,
+    "changePercent": 10,
+    "turnover": 5042084166,
+    "volume": 19428344,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002920",
+    "name": "德赛西威",
+    "market": "SZ",
+    "price": 106.96,
+    "changePercent": 1.154,
+    "turnover": 512473618,
+    "volume": 4788679,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "002938",
+    "name": "鹏鼎控股",
+    "market": "SZ",
+    "price": 56.66,
+    "changePercent": 1.906,
+    "turnover": 1733032849,
+    "volume": 30645778,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "003816",
+    "name": "中国广核",
+    "market": "SZ",
+    "price": 4.47,
+    "changePercent": -1.542,
+    "turnover": 809127663,
+    "volume": 180296831,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300014",
+    "name": "亿纬锂能",
+    "market": "SZ",
+    "price": 69.85,
+    "changePercent": 7.28,
+    "turnover": 6697939071,
+    "volume": 97342563,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300015",
+    "name": "爱尔眼科",
+    "market": "SZ",
+    "price": 9.63,
+    "changePercent": 1.368,
+    "turnover": 460507250,
+    "volume": 47862691,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300033",
+    "name": "同花顺",
+    "market": "SZ",
+    "price": 231.11,
+    "changePercent": 6.793,
+    "turnover": 4671218368,
+    "volume": 20246976,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300059",
+    "name": "东方财富",
+    "market": "SZ",
+    "price": 19.86,
+    "changePercent": 4.802,
+    "turnover": 10955104121,
+    "volume": 548212261,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300122",
+    "name": "智飞生物",
+    "market": "SZ",
+    "price": 15.72,
+    "changePercent": 0.512,
+    "turnover": 223970134,
+    "volume": 14196488,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300124",
+    "name": "汇川技术",
+    "market": "SZ",
+    "price": 68.4,
+    "changePercent": 3.574,
+    "turnover": 1960034062,
+    "volume": 28900841,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300142",
+    "name": "沃森生物",
+    "market": "SZ",
+    "price": 12.6,
+    "changePercent": 0.159,
+    "turnover": 427655134,
+    "volume": 33721232,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300223",
+    "name": "北京君正",
+    "market": "SZ",
+    "price": 112.08,
+    "changePercent": 2.366,
+    "turnover": 2065694041,
+    "volume": 18426844,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300274",
+    "name": "阳光电源",
+    "market": "SZ",
+    "price": 131.24,
+    "changePercent": 6.01,
+    "turnover": 12435201105,
+    "volume": 95444799,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300308",
+    "name": "中际旭创",
+    "market": "SZ",
+    "price": 741.46,
+    "changePercent": 6.99,
+    "turnover": 20783809861,
+    "volume": 28918552,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300316",
+    "name": "晶盛机电",
+    "market": "SZ",
+    "price": 42.5,
+    "changePercent": 2.682,
+    "turnover": 1047437625,
+    "volume": 24748418,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300347",
+    "name": "泰格医药",
+    "market": "SZ",
+    "price": 58.01,
+    "changePercent": 3.961,
+    "turnover": 865299022,
+    "volume": 15111987,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300408",
+    "name": "三环集团",
+    "market": "SZ",
+    "price": 59.76,
+    "changePercent": 2.014,
+    "turnover": 1668019329,
+    "volume": 27737006,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300413",
+    "name": "芒果超媒",
+    "market": "SZ",
+    "price": 21.28,
+    "changePercent": 1.672,
+    "turnover": 278112659,
+    "volume": 13067379,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300433",
+    "name": "蓝思科技",
+    "market": "SZ",
+    "price": 30.39,
+    "changePercent": 2.427,
+    "turnover": 2382230592,
+    "volume": 78464719,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300450",
+    "name": "先导智能",
+    "market": "SZ",
+    "price": 52.34,
+    "changePercent": 4.097,
+    "turnover": 3184638317,
+    "volume": 60908261,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300454",
+    "name": "深信服",
+    "market": "SZ",
+    "price": 105.73,
+    "changePercent": 2.9,
+    "turnover": 1189269025,
+    "volume": 11229179,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300496",
+    "name": "中科创达",
+    "market": "SZ",
+    "price": 60.64,
+    "changePercent": 1.609,
+    "turnover": 501060128,
+    "volume": 8246100,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300498",
+    "name": "温氏股份",
+    "market": "SZ",
+    "price": 16.5,
+    "changePercent": -0.542,
+    "turnover": 407699413,
+    "volume": 24585087,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300628",
+    "name": "亿联网络",
+    "market": "SZ",
+    "price": 34.75,
+    "changePercent": 1.076,
+    "turnover": 169350322,
+    "volume": 4877139,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300661",
+    "name": "圣邦股份",
+    "market": "SZ",
+    "price": 76.45,
+    "changePercent": -4.126,
+    "turnover": 2875221482,
+    "volume": 37383196,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300750",
+    "name": "宁德时代",
+    "market": "SZ",
+    "price": 417.11,
+    "changePercent": 6.954,
+    "turnover": 17021725625,
+    "volume": 41805108,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300751",
+    "name": "迈为股份",
+    "market": "SZ",
+    "price": 219.71,
+    "changePercent": 3.15,
+    "turnover": 2211357162,
+    "volume": 10217636,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300759",
+    "name": "康龙化成",
+    "market": "SZ",
+    "price": 31.23,
+    "changePercent": 2.226,
+    "turnover": 1342776821,
+    "volume": 43151078,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300760",
+    "name": "迈瑞医疗",
+    "market": "SZ",
+    "price": 158.66,
+    "changePercent": 1.51,
+    "turnover": 1233474876,
+    "volume": 7789855,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300763",
+    "name": "锦浪科技",
+    "market": "SZ",
+    "price": 94.37,
+    "changePercent": 3.989,
+    "turnover": 2401867832,
+    "volume": 25411086,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300782",
+    "name": "卓胜微",
+    "market": "SZ",
+    "price": 101.17,
+    "changePercent": 3.732,
+    "turnover": 3230154766,
+    "volume": 32700848,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300896",
+    "name": "爱美客",
+    "market": "SZ",
+    "price": 115.41,
+    "changePercent": 1.835,
+    "turnover": 210043215,
+    "volume": 1825309,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300919",
+    "name": "中伟新材",
+    "market": "SZ",
+    "price": 52.9,
+    "changePercent": 3.32,
+    "turnover": 1251031799,
+    "volume": 23805647,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300957",
+    "name": "贝泰妮",
+    "market": "SZ",
+    "price": 37.75,
+    "changePercent": 0.533,
+    "turnover": 123989837,
+    "volume": 3271772,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300979",
+    "name": "华利集团",
+    "market": "SZ",
+    "price": 43.25,
+    "changePercent": -2.37,
+    "turnover": 190169943,
+    "volume": 4368280,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "300999",
+    "name": "金龙鱼",
+    "market": "SZ",
+    "price": 28.42,
+    "changePercent": 1.103,
+    "turnover": 194297027,
+    "volume": 6841820,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  },
+  {
+    "symbol": "301269",
+    "name": "华大九天",
+    "market": "SZ",
+    "price": 84.97,
+    "changePercent": 0.914,
+    "turnover": 318279790,
+    "volume": 3734494,
+    "timestamp": "2026-04-10T06:27:31.872Z"
+  }
+]

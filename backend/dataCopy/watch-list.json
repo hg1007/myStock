@@ -1,0 +1,47 @@
+[
+  {
+    "userId": "default",
+    "targetSymbol": "920177",
+    "targetType": "ipo",
+    "createdAt": "2026-04-07T12:32:18.451Z",
+    "enableIpoRemind": true,
+    "enablePriceAlert": null,
+    "groupName": "测试"
+  },
+  {
+    "userId": "default",
+    "targetSymbol": "920007",
+    "targetType": "ipo",
+    "createdAt": "2026-04-08T02:30:41.004Z",
+    "enableIpoRemind": true,
+    "enablePriceAlert": null,
+    "groupName": "测试分组B"
+  },
+  {
+    "userId": "default",
+    "targetSymbol": "600000",
+    "targetType": "stock",
+    "createdAt": "2026-04-08T04:39:48.946Z",
+    "enableIpoRemind": null,
+    "enablePriceAlert": null,
+    "groupName": "价值投资"
+  },
+  {
+    "userId": "default",
+    "targetSymbol": "601012",
+    "targetType": "stock",
+    "createdAt": "2026-04-08T04:42:24.133Z",
+    "enableIpoRemind": null,
+    "enablePriceAlert": null,
+    "groupName": "默认分组"
+  },
+  {
+    "userId": "default",
+    "targetSymbol": "002594",
+    "targetType": "stock",
+    "createdAt": "2026-04-08T04:43:10.150Z",
+    "enableIpoRemind": null,
+    "enablePriceAlert": null,
+    "groupName": "短线观察"
+  }
+]
